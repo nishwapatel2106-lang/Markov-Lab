@@ -18,3 +18,19 @@ View your app in AI Studio: https://ai.studio/apps/dfff10fd-aac5-4390-b423-5caa9
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+## 👥 Team Members & Contributions
+
+| Name | Contribution |
+|---|---|
+| Nishwa Patel | Project Coding & Development |
+| Patel Nishit Kumar | UI Design & Project Development |
+| Patil Riddhi | PPT Preparation & Presentation |
+| Raj Sambhaji | PPT Preparation & Presentation |
+
+## Acknowledgement
+
+I worked on the coding and development of Markov Lab along with Patel Nishit Kumar, who handled UI design and project development.
+
+Patil Riddhi and Raj Sambhaji contributed to the PPT preparation and presentation.
+
+I sincerely appreciate their contributions and efforts.
