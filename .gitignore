@@ -6,3 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+node_modules/
+*.db-shm
+*.db-wal
+package-lock.json
+server.js
